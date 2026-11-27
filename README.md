@@ -6,6 +6,6 @@
     <li><a href = "">weights bachnorm</a></li>
     <li><a href = "">weights gelu</a></li>
      <li><a href = "">weights relu</a></li>
-    <li><a href = "">data</a></li>
+    <li><a href = "https://github.com/anasgri/learning_pytorch/blob/main/bookings_test.csv">data</a></li>
   </ul>
 </ul>
